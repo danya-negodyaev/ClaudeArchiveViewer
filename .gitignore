@@ -1,0 +1,15 @@
+# Public source allowlist. Keep personal archives and generated files out of Git.
+*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/build.ps1
+!/ClaudeArchiveViewer.csproj
+!/src/
+!/src/*.cs
+!/src/MainWindow.xaml
+!/tests/
+!/tests/SmokeTests.cs
+!/.github/
+!/.github/workflows/
+!/.github/workflows/release.yml
